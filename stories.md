@@ -65,7 +65,8 @@ America, Europe, Africa, Asia, Oceania).
 
 ## Markets box — 3 stories
 
-18. **AI sell-off: Nvidia −7.8% after delaying its quarterly filing, citing control weaknesses;** Nasdaq 24,186.78
+18. **AI sell-off: Nvidia −7.8% on the day (Yahoo: "fell over 7%"); after the close it filed notice that its 10-Q
+    will be late, citing control weaknesses;** Nasdaq 24,186.78
     (−2.37%), S&P 500 7,297.07 (−1.47%), Dow 50,760.79 (−0.77%).
     - https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/
     - https://thecircuitry.to/article/sp-500-falls-147-to-729707-as-nasdaq-drops-237-on-ai-selloff-mx9i33ec
