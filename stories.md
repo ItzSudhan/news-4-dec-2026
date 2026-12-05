@@ -48,7 +48,8 @@ America, Europe, Africa, Asia, Oceania).
     - https://www.bnnbloomberg.ca/markets/oil/2026/12/04/israeli-opposition-leader-eisenkot-still-working-on-forming-government-and-other-mideast-news/
     - https://www.jns.org/news/israel-news/eisenkot-says-bloc-agreed-on-coalition-deals-moves-to-form-government
 12. **Gaza — Israeli fire kills a 3-year-old girl, Al-Aqsa hospital says.** (AP, same BNN link as 11)
-13. **Iraq — tens of thousands rally for Muqtada al-Sadr in Baghdad.** (AP, same BNN link as 11)
+13. **Iraq — Muqtada al-Sadr's followers rally at Friday prayers in Baghdad's Tahrir Square** to back Prime Minister
+    Ali al-Zaidi's government. (AP, same BNN link as 11)
 14. **Nigeria — gunmen kill more than 30 in Plateau State, a local group says** (residents told Punch 40+).
     - https://www.vanguardngr.com/2026/12/plateau-gunmen-kill-over-30-raze-1000-houses-in-fresh-attacks/
     - https://tribuneonlineng.com/gunmen-kill-over-30-in-plateau-communities-set-several-houses-on-fire/
