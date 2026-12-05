@@ -264,6 +264,31 @@ for (const flat of Object.values(LAND)) el('path', { d: pathOf(flat) }, land);
 const seas = el('g', { fill: '#c4d9d6', stroke: '#8a6f45', 'stroke-width': 1.1 });
 for (const flat of Object.values(SEAS)) el('path', { d: pathOf(flat) }, seas);
 
+// atlas touches: ocean names, compass rose, key
+const oceanText = (x, y, s, anchor = 'middle') => {
+  const t = el('text', { x, y, 'text-anchor': anchor, fill: '#557f7a', 'font-family': 'Georgia, serif',
+    'font-style': 'italic', 'font-size': 16, 'letter-spacing': 6 });
+  t.textContent = s;
+};
+oceanText(392, 660, 'ATLANTIC OCEAN');
+oceanText(735, 650, 'INDIAN OCEAN');
+oceanText(1012, 672, 'PACIFIC', 'end');
+oceanText(306, 334, 'ATLANTIC');
+const rose = el('g', { transform: 'translate(62 640)' });
+el('circle', { r: 27, fill: 'none', stroke: '#557f7a', 'stroke-width': 1.5 }, rose);
+el('circle', { r: 21, fill: 'none', stroke: '#557f7a', 'stroke-width': 0.8 }, rose);
+el('path', { d: 'M0 -34 L6 0 L0 34 L-6 0 Z', fill: '#1c1915' }, rose);
+el('path', { d: 'M-34 0 L0 6 L34 0 L0 -6 Z', fill: '#8a6f45' }, rose);
+el('path', { d: 'M0 -34 L6 0 L0 0 Z', fill: '#b3200f' }, rose);
+const n = el('text', { x: 0, y: -38, 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 800, fill: '#1c1915',
+  'font-family': '"Avenir Next Condensed", sans-serif' }, rose);
+n.textContent = 'N';
+const key = el('g', { transform: 'translate(112 646)' });
+el('circle', { cx: 8, cy: 0, r: 6.5, fill: '#b3200f', stroke: '#fffaf0', 'stroke-width': 2.2 }, key);
+const kt = el('text', { x: 20, y: 5, 'font-size': 15, 'font-weight': 700, fill: '#1c1915',
+  'font-family': '"Avenir Next Condensed", sans-serif' }, key);
+kt.textContent = 'where it happened';
+
 // ---------- story places, leader lines to their card or label ----------
 // each: [element id, lon, lat, which edge of the element the line meets: 'b'ottom,'t'op,'l'eft,'r'ight, position 0..1 along it]
 const PINS = [
