@@ -52,7 +52,8 @@ America, Europe, Africa, Asia, Oceania).
 14. **Nigeria — gunmen kill more than 30 in Plateau State, a local group says** (residents told Punch 40+).
     - https://www.vanguardngr.com/2026/12/plateau-gunmen-kill-over-30-raze-1000-houses-in-fresh-attacks/
     - https://tribuneonlineng.com/gunmen-kill-over-30-in-plateau-communities-set-several-houses-on-fire/
-15. **Sydney hits about 40°C; total fire bans** as the south-east heatwave starts.
+15. **Sydney heatwave: temperatures in the high 30s °C on Friday; total fire bans** across Greater Sydney, the Central
+    Coast and Blue Mountains (Al Jazeera; 39 °C was the forecast, so the map says "high 30s", not a single reading).
     - https://aljazeera.com/news/2026/12/4/sydney-bakes-in-first-major-heatwave-of-australias-bushfire-season
     - https://kfgo.com/2026/12/04/australias-southeast-faces-high-bushfire-risk-in-heatwave/
 16. **Brazil — Supreme Court opens its virtual vote on the "Dosimetria" law, which could cut Bolsonaro's sentence.**
