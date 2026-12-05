@@ -36,19 +36,20 @@
   .hero svg.ico { grid-row: 1; grid-column: 1; width: 50px; height: 50px; }
   .hero .t { display: contents; }
   .hero .top { grid-row: 1; grid-column: 2; min-width: 0; }
-  .hero .k { font: 800 14px/1 "Avenir Next Condensed", sans-serif; color: var(--red); letter-spacing: .5px; text-transform: uppercase; white-space: nowrap; }
-  .hero .n { font: 800 36px/0.98 "Avenir Next Condensed", sans-serif; margin-top: 1px; white-space: nowrap; }
-  .hero .h { grid-row: 2; grid-column: 1 / 3; font: 700 17px/1.06 "Avenir Next Condensed", sans-serif; margin-top: 3px; }
+  .hero .k { font: 800 15px/1 "Avenir Next Condensed", sans-serif; color: var(--red); letter-spacing: .3px; text-transform: uppercase; white-space: nowrap; }
+  .hero .n { font: 800 38px/0.95 "Avenir Next Condensed", sans-serif; margin-top: 1px; white-space: nowrap; }
+  .hero .h { grid-row: 2; grid-column: 1 / 3; font: 700 18.5px/1.05 "Avenir Next Condensed", sans-serif; margin-top: 3px; }
+  .hero.lead { border-color: var(--red); border-width: 4px; box-shadow: 4px 4px 0 rgba(179,32,15,.45); }
 
   /* medium labels */
   .lab { position: absolute; background: rgba(255,250,240,.93); border: 2px solid var(--ink); border-radius: 3px;
-         padding: 2px 6px 3px; font: 700 17px/1.07 "Avenir Next Condensed", sans-serif; }
+         padding: 2px 6px 3px; font: 700 18px/1.05 "Avenir Next Condensed", sans-serif; }
   .lab b { font-weight: 800; color: var(--red); }
 
   /* bottom */
-  .bottom { position: absolute; left: 0; top: 650px; width: 1024px; height: 374px; background: var(--paper);
+  .bottom { position: absolute; left: 0; top: 680px; width: 1024px; height: 344px; background: var(--paper);
             border-top: 4px double var(--ink); }
-  .mk { position: absolute; left: 12px; top: 12px; width: 470px; height: 330px; border: 3px solid var(--ink); background: var(--card); padding: 8px 12px; }
+  .mk { position: absolute; left: 12px; top: 12px; width: 470px; height: 304px; border: 3px solid var(--ink); background: var(--card); padding: 7px 12px; }
   .mk h2 { font: 800 25px/1 "Avenir Next Condensed", sans-serif; }
   .mk h2 span { color: var(--red); }
   .mk .row { display: flex; align-items: baseline; border-top: 1px solid #cbbd9f; padding: 3px 0 2px; }
@@ -58,7 +59,7 @@
   .also { position: absolute; left: 498px; top: 12px; width: 514px; }
   .also h2 { font: 800 25px/1 "Avenir Next Condensed", sans-serif; border-bottom: 3px solid var(--ink); padding-bottom: 3px; }
   .also ul { list-style: none; }
-  .also li { font: 700 21px/1.1 "Avenir Next Condensed", sans-serif; padding: 5px 0 5px 16px; border-bottom: 1px solid #cbbd9f; position: relative; }
+  .also li { font: 700 21px/1.1 "Avenir Next Condensed", sans-serif; padding: 4px 0 4px 16px; border-bottom: 1px solid #cbbd9f; position: relative; }
   .also li:before { content: ""; position: absolute; left: 1px; top: 12px; width: 8px; height: 8px; background: var(--red); }
   .foot { position: absolute; left: 12px; right: 12px; bottom: 6px; font: 700 13px/1.1 "Avenir Next Condensed", sans-serif; color: #5a5045; text-align: center; }
 </style>
@@ -108,18 +109,18 @@
   <div class="h">in blast at Russia's main nuclear-arms lab; officials say no radiation leak</div></div>
 </div>
 
-<div class="hero" id="c-rbi" style="left:748px; top:262px; width:200px;">
+<div class="hero" id="c-rbi" style="left:690px; top:258px; width:164px;">
   <svg class="ico" viewBox="0 0 62 62">
     <rect x="1" y="1" width="60" height="60" rx="4" fill="#0f5d4c"/>
     <text x="22" y="47" font-family="Arial" font-weight="700" font-size="40" fill="#f3ead3" text-anchor="middle">₹</text>
     <path d="M46 48 L46 16" stroke="#ffd166" stroke-width="6" stroke-linecap="round"/>
     <path d="M36 22 L46 9 L56 22 Z" fill="#ffd166"/>
   </svg>
-  <div class="t"><div class="top"><div class="k">India rate hike</div><div class="n">6.00%</div></div>
+  <div class="t"><div class="top"><div class="k">India</div><div class="n">6.00%</div></div>
   <div class="h">RBI raises key rate by a bigger-than-expected half point</div></div>
 </div>
 
-<div class="hero" id="c-hormuz" style="left:626px; top:448px; width:222px;">
+<div class="hero lead" id="c-hormuz" style="left:622px; top:444px; width:230px;">
   <svg class="ico" viewBox="0 0 62 62">
     <rect x="1" y="1" width="60" height="60" rx="4" fill="#1d4f72"/>
     <path d="M6 16 L34 16 L46 8 L50 8 L44 17 L56 18 L56 21 L44 22 L50 31 L46 31 L34 23 L6 23 L4 19 Z" fill="#f3ead3" transform="rotate(18 30 20)"/>
@@ -132,7 +133,7 @@
   <div class="h">US jet lost, cause under investigation; pilot rescued by drone boat. Iran: strait stays shut, “no discounts”</div></div>
 </div>
 
-<div class="hero" id="c-ebola" style="left:300px; top:482px; width:180px;">
+<div class="hero" id="c-ebola" style="left:298px; top:500px; width:186px;">
   <svg class="ico" viewBox="0 0 62 62">
     <rect x="1" y="1" width="60" height="60" rx="4" fill="#5a2a6e"/>
     <path d="M10 46 C10 20, 30 14, 40 22 C50 30, 44 44, 34 40 C26 37, 30 28, 36 30" stroke="#f3ead3" stroke-width="7" fill="none" stroke-linecap="round"/>
@@ -144,13 +145,20 @@
 
 <!-- MEDIUM LABELS -->
 <div class="lab" id="l-europe" style="left:236px; top:200px; width:178px;">France summons Russian envoy over <b>“fake” Macron call transcript</b></div>
-<div class="lab" id="l-ukraine" style="left:440px; top:206px; width:150px;">Kyiv says it hit Russian <b>explosives plants</b></div>
-<div class="lab" id="l-mideast" style="left:376px; top:296px; width:178px;"><b>Israel:</b> Eisenkot eyes emergency gov't<br><b>Gaza:</b> girl, 3, killed by tank fire, hospital says<br><b>Iraq:</b> huge pro-Sadr rally in Baghdad</div>
-<div class="lab" id="l-sudan" style="left:396px; top:420px; width:150px;">UN: <b>19m</b> face acute hunger in Sudan</div>
-<div class="lab" id="l-botswana" style="left:604px; top:592px; width:236px;"><b>41 elephants</b> dead in Botswana after pump fails</div>
-<div class="lab" id="l-cape" style="left:330px; top:592px; width:150px;"><b>Cape Town:</b> fire razes ~100 homes</div>
-<div class="lab" id="l-manila" style="left:890px; top:420px; width:128px;"><b>Philippines:</b> VP Duterte testifies at her impeachment trial</div>
+<div class="lab" id="l-ukraine" style="left:422px; top:204px; width:164px;">Kyiv says it hit Russian <b>explosives plants</b></div>
+<div class="lab" id="l-mideast" style="left:376px; top:294px; width:180px;"><b>Israel:</b> Eisenkot eyes emergency gov't<br><b>Gaza:</b> Israeli fire kills girl, 3, hospital says<br><b>Iraq:</b> mass rally for Sadr</div>
+<div class="lab" id="l-nigeria" style="left:378px; top:432px; width:186px;"><b>Nigeria:</b> gunmen kill 30+ in Plateau, group says</div>
 <div class="lab" id="l-aus" style="left:858px; top:526px; width:160px;"><b>Sydney</b> hits about 40°C; total fire bans</div>
+
+<div class="hero" id="c-papua" style="left:858px; top:250px; width:162px; grid-template-columns: 40px 1fr;">
+  <svg class="ico" viewBox="0 0 62 62" style="width:40px; height:40px;">
+    <rect x="1" y="1" width="60" height="60" rx="4" fill="#7a2e0e"/>
+    <path d="M31 6 C40 18, 50 24, 46 40 C44 50, 36 56, 31 56 C22 56, 14 49, 15 39 C16 30, 22 28, 24 20 C28 26, 30 30, 31 6 Z" fill="#ff9a2e"/>
+    <path d="M31 28 C36 36, 40 40, 38 47 C36 52, 26 52, 24 46 C22 40, 28 37, 31 28 Z" fill="#ffe08a"/>
+  </svg>
+  <div class="t"><div class="top"><div class="k">Papua riots</div><div class="n">62</div></div>
+  <div class="h">killed since Tuesday, Indonesian police say; 11,000 evacuated</div></div>
+</div>
 <div class="lab" id="l-brazil" style="left:8px; top:486px; width:170px;"><b>Brazil:</b> top court starts vote on law that could cut Bolsonaro's term</div>
 <div class="lab" id="l-spacex" style="left:8px; top:392px; width:138px;"><b>SpaceX</b> launches radar satellites</div>
 
@@ -162,16 +170,18 @@
     <div class="row"><div class="nm">S&amp;P 500</div><div class="v">−1.47%</div><div class="d">7,297.07</div></div>
     <div class="row"><div class="nm">Dow</div><div class="v">−0.77%</div><div class="d">50,760.79</div></div>
     <div class="row"><div class="nm">Bitcoin</div><div class="v">&lt;$50K</div><div class="d">first time in 2 years, on quantum-hacking fears</div></div>
-    <div class="row"><div class="nm">Brent oil</div><div class="v">$91.63</div><div class="d">−1.4% as US stocks of crude rise</div></div>
+    <div class="row"><div class="nm">Brent oil</div><div class="v">$91.63</div><div class="d">a barrel, down 1.4%</div></div>
   </div>
   <div class="also">
     <h2>ALSO ON FRIDAY</h2>
     <ul>
-      <li>Iran's Guards claim mines hit 3 tankers in Hormuz (unverified)</li>
-      <li>Nvidia's Huang said “I don't recall” 138 times, House transcripts show</li>
-      <li>Christine Lagarde elected to lead the World Economic Forum</li>
-      <li>Trump renames a California national forest after John Wayne</li>
+      <li>Iran's Guards claim mines hit 3 tankers (unverified)</li>
       <li>Trump says new Israeli strikes on Iran “would make sense”</li>
+      <li>Syria: Israel says it killed 6 gunmen after drone downed</li>
+      <li>Nvidia's Huang said “I don't recall” 138 times to House</li>
+      <li>Christine Lagarde elected to lead World Economic Forum</li>
+      <li>Trump renames a California forest after John Wayne</li>
+      <li>Philippine VP Duterte testifies at impeachment trial</li>
       <li>F1 finale: Norris fastest in Abu Dhabi practice</li>
     </ul>
   </div>
@@ -242,10 +252,10 @@ function pathOf(flat) {
 }
 
 // ocean
-el('rect', { x: 0, y: 0, width: 1024, height: 660, fill: '#c4d9d6' });
+el('rect', { x: 0, y: 0, width: 1024, height: 690, fill: '#c4d9d6' });
 // graticule every 15 degrees
 const grid = el('g', { stroke: '#aac6c2', 'stroke-width': 1, fill: 'none' });
-for (let lon = -120; lon <= 165; lon += 15) el('path', { d: `M${px(lon)} 0 V660` }, grid);
+for (let lon = -120; lon <= 165; lon += 15) el('path', { d: `M${px(lon)} 0 V690` }, grid);
 for (let lat = -60; lat <= 75; lat += 15) el('path', { d: `M0 ${py(lat).toFixed(1)} H1024` }, grid);
 el('path', { d: `M0 ${py(0)} H1024`, stroke: '#8fb2ad', 'stroke-width': 1.5, 'stroke-dasharray': '6 4' });
 // land
@@ -266,10 +276,8 @@ const PINS = [
   ['l-europe', 2.3, 48.9, 'r', 0.6],
   ['l-ukraine', 39, 45, 'b', 0.8],
   ['l-mideast', 34.4, 31.5, 'r', 0.35],
-  ['l-sudan', 32.5, 15.6, 'r', 0.5],
-  ['l-botswana', 23.5, -22, 'l', 0.4],
-  ['l-cape', 18.4, -33.9, 'r', 0.5],
-  ['l-manila', 121, 14.6, 't', 0.2],
+  ['l-nigeria', 8.9, 9.4, 't', 0.5],
+  ['c-papua', 138.9, -4.1, 'b', 0.5],
   ['l-aus', 150, -34.5, 'b', 0.8],
   ['l-brazil', -47.9, -15.8, 'r', 0.3],
   ['l-spacex', -80.6, 28.5, 't', 0.7],

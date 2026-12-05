@@ -4,15 +4,25 @@
 //
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
-import { copyFileSync, readFileSync } from 'node:fs';
+import { copyFileSync, existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const source = new URL('./entry.png', import.meta.url);
 const target = join(process.env.MAKEFUN_OUTPUT_DIR ?? '/output', 'entry.png');
+if (!existsSync(source)) {
+  console.error('entry.png is missing: run ./render.sh first');
+  process.exit(1);
+}
 copyFileSync(source, target);
 
-// Warn locally when the committed picture breaks a gate limit (1 MiB, 1024x1024, PNG or JPEG).
+// The output must be the committed picture, byte for byte, so every run gives the same file.
 const bytes = readFileSync(source);
+if (!bytes.equals(readFileSync(target))) {
+  console.error(`copy to ${target} does not match entry.png`);
+  process.exit(1);
+}
+
+// Warn locally when the committed picture breaks a gate limit (1 MiB, 1024x1024, PNG or JPEG).
 const size = imageSize(bytes);
 if (bytes.length > 1048576) console.error(`entry.png is ${bytes.length} bytes, over the 1 MiB cap`);
 if (!size) console.error('entry.png is neither a PNG nor a JPEG');
